@@ -1,7 +1,18 @@
+import re
+
+
+def remove_liquid_comments(text):
+    """Exclude Jekyll-only comment blocks from the GitHub profile."""
+    return re.sub(
+        r'{%-?\s*comment\s*-?%}.*?{%-?\s*endcomment\s*-?%}',
+        '', text, flags=re.DOTALL,
+    ).strip()
+
+
 if __name__ == '__main__':
     _header = "### Hi there, I'm [Siteng Huang (黄思腾 in Chinese)](https://kyonhuang.top/)! 👋 You can also call me Kyon Huang."
     base_dir = '../_pages/includes/'
-    _intro = open(f'{base_dir}/intro.md').read().strip()
+    _intro = remove_liquid_comments(open(f'{base_dir}/intro.md').read())
     # _homepage = open(f'{base_dir}/homepage.md').read().strip()
     # _pub = open(f'{base_dir}/pub_short.md').read().strip()
     _news = open(f'{base_dir}/news.md').read().strip()

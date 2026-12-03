@@ -9,8 +9,8 @@ main:
   - title: "News"
     url: "/#-news"
 
-  - title: "Publications"
-    url: "/#-publications"
+  - title: "Research"
+    url: "/#-research"
 
   # - title: "Honors and Awards"
   #   url: "/#-honors-and-awards"
@@ -24,9 +24,6 @@ main:
   # - title: "Internships"
   #   url: "/#-internships"
 
-  - title: "Internship Experience"
-    url: "/#-internship-experience"
-
   - title: "Services"
     url: "/#-services"
 
@@ -38,6 +35,3 @@ main:
 
   # - title: "Projects"
   #   url: /publications/
-
-  - title: "CV (English)"
-    url: /files/SitengHuang_CV_en.pdf

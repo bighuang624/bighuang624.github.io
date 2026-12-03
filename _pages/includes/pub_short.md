@@ -3,6 +3,8 @@
 
 ### Peer-reviewed Conference
 
+<img src="https://img.shields.io/badge/AAAI-2027-blue?style=flat-square"> Pengxiang Ding, Jianfei Ma, Xinyang Tong, Binghong Zou, Xinxin Luo, Yiguo Fan, Ting Wang, Hongchao Lu, Qishen Wang, Panzhong Mo, Jinxin Liu, Yuefan Wang, Huaicheng Zhou, Wenshuo Feng, Jiacheng Liu, <u>Siteng Huang</u>, Yonghao Dang, Donglin Wang, &quot;**Toward Universal Humanoid Control via Self-Supervised Language-Motion Alignment**&quot;. In *Proceedings of the 41th AAAI Conference on Artificial Intelligence*.
+
 <img src="https://img.shields.io/badge/NeurIPS-2026-blue?style=flat-square"> Jun Cen†, <u>Siteng Huang†</u>, Yuqian Yuan†, Kehan Li†, Hangjie Yuan, Chaohui Yu, Yuming Jiang, Jiayan Guo, Hao Luo, Fan Wang, Xin Li, Deli Zhao, Hao Chen, &quot;**RynnVLA-002: A Unified Vision-Language-Action and World Model**&quot;. In *Proceedings of the 40th Annual Conference on Neural Information Processing Systems*. [[arXiv](https://arxiv.org/abs/2511.17502)] [[huggingface paper](https://huggingface.co/papers/2511.17502)] [[github](https://github.com/alibaba-damo-academy/RynnVLA-002)] [[Twitter@AK](https://x.com/_akhaliq/status/1992973969784213854)]
 
 <img src="https://img.shields.io/badge/NeurIPS-2026-blue?style=flat-square"> Yi Pan, Miao Pan, Qi Lu, Jiaming Huang, Man Zhang, <u>Siteng Huang</u>, Xin Li, Jie Zhang, Yongliang Shen, Xuhong Zhang, Wenqi Zhang, &quot;**VLA-Corrector: Lightweight Detect-and-Correct Inference for Adaptive Action Horizon**&quot;. In *Proceedings of the 40th Annual Conference on Neural Information Processing Systems*. [[arXiv](https://arxiv.org/abs/2607.01804)] [[github](https://github.com/ZJU-OmniAI/vla-corrector)]
@@ -85,9 +87,13 @@
 
 ### Preprints & Under Submission
 
+<a href="https://arxiv.org/abs/2612.02557" target="_blank"><img src="https://img.shields.io/badge/arXiv-2612.02557-B31B1B?style=flat-square"></a> Kehan Li, Kun Xiang, Zesen Cheng, Pengchong Qiao, Minghao Zhu, Bohan Hou, Xin Li, Minghua Zeng, <u>Siteng Huang</u>, Yaxi Zhao, Xu Wang, Siheng Li, Chengju Liu, Jianfei Yang, Deli Zhao, Mingxiu Chen, &quot;**Neso: Unlocking Robot-Use Capability in LLMs Efficiently via Reinforcement Learning**&quot;. *arXiv preprint arXiv:2612.02557*. [[pdf](https://arxiv.org/pdf/2612.02557.pdf)] [[github](https://github.com/molinx-ai/Neso)] [[project page](https://molinx.com/research/neso/)]
+
+<a href="https://arxiv.org/abs/2611.26427" target="_blank"><img src="https://img.shields.io/badge/arXiv-2611.26427-B31B1B?style=flat-square"></a> Xuyang Liu, Chenwen Lu, Junxi Wang, Siyu Ren, Xinying Lin, <u>Siteng Huang</u>, Hongli Sun, Linfeng Zhang, Honggang Chen, &quot;**MemFolder: Structure-Guided Memory Folding for Efficient Agent Memory Management**&quot;. *arXiv preprint arXiv:2611.26427*. [[pdf](https://arxiv.org/pdf/2611.26427.pdf)] [[github](https://github.com/xuyang-liu16/MemFolder)]
+
 <a href="https://arxiv.org/abs/2610.36791" target="_blank"><img src="https://img.shields.io/badge/arXiv-2610.36791-B31B1B?style=flat-square"></a> Haoyu Zhao, Yinzhou Tang, Zixuan Wang, Minghao Zhu, Dongchi Huang, Xingyue Zhao, Qin Zhao, Kehan Li, <u>Siteng Huang✉</u>, Xin Li, Zhenyu Zeng, Mingxiu Chen, Deli Zhao, Zhongyu Li✉, &quot;**RynnWorld-Latent: A Cross-Embodiment World Model Conditioned on Universal Latent Actions**&quot;. *arXiv preprint arXiv:2610.36791*. [[pdf](https://arxiv.org/pdf/2610.36791.pdf)] [[github](https://github.com/alibaba-damo-academy/RynnWorld-Latent)] [[project page](https://alibaba-damo-academy.github.io/RynnWorld-Latent.github.io/)]
 
-<a href="https://arxiv.org/abs/2610.34356" target="_blank"><img src="https://img.shields.io/badge/arXiv-2610.34356-B31B1B?style=flat-square"></a> Haoyu Zhao, Xingyue Zhao, Zhian Su, Bohan Hou, Yinzhou Tang, Fengyi Wang, Kehan Li, Yuming Jiang, <u>Siteng Huang✉</u>, Xin Li, Zhenyu Zeng, Mingxiu Chen, Deli Zhao, Zhongyu Li✉, &quot;**RynnVLA-Latent: Scaling Robotic Manipulation Foundation Models with 3D-Grounded Latent Actions**&quot;. *arXiv preprint arXiv:2610.34356*. [[pdf](https://arxiv.org/pdf/2610.34356.pdf)] [[github](https://github.com/alibaba-damo-academy/RynnVLA-Latent)] [[project page](https://alibaba-damo-academy.github.io/RynnVLA-Latent.github.io/)]
+<a href="https://arxiv.org/abs/2610.34356" target="_blank"><img src="https://img.shields.io/badge/arXiv-2610.34356-B31B1B?style=flat-square"></a> Haoyu Zhao, Xingyue Zhao, Zhian Su, Bohan Hou, Yinzhou Tang, Fengyi Wang, Kehan Li, Yuming Jiang, Zhenyu Zeng, Mingxiu Chen, Deli Zhao, <u>Siteng Huang✉</u>, Xin Li, Zhongyu Li✉, &quot;**RynnVLA-Latent: Scaling Robotic Manipulation Foundation Models with 3D-Grounded Latent Actions**&quot;. *arXiv preprint arXiv:2610.34356*. [[pdf](https://arxiv.org/pdf/2610.34356.pdf)] [[github](https://github.com/alibaba-damo-academy/RynnVLA-Latent)] [[project page](https://alibaba-damo-academy.github.io/RynnVLA-Latent.github.io/)] [[量子位](https://mp.weixin.qq.com/s/svNUuCE4rPumnjhjwT6XnA)]
 
 <a href="https://arxiv.org/abs/2610.32965" target="_blank"><img src="https://img.shields.io/badge/arXiv-2610.32965-B31B1B?style=flat-square"></a> Minghao Zhu, Bohan Hou, Kun Xiang, Zixuan Wang, Yinzhou Tang, Yifei Yang, Zhikai Wang, Tianyi Zhang, Kehan Li, Haoyu Zhao, <u>Siteng Huang</u>, Leigang Qu, Sicong Leng, Dongchi Huang, Mingxiu Chen, Shijian Lu, Yue Wang, Xiaodan Liang, Zhenyu Zeng, Deli Zhao, Chengju Liu, Jianfei Yang, Xin Li, &quot;**RynnUnify: Towards Unified Embodied Brain**&quot;. *arXiv preprint arXiv:2610.32965*. [[pdf](https://arxiv.org/pdf/2610.32965.pdf)] [[github](https://github.com/alibaba-damo-academy/RynnUnify)] [[project page](https://alibaba-damo-academy.github.io/RynnUnify.github.io/)]
 
@@ -121,7 +127,9 @@
 
 <a href="https://arxiv.org/abs/2408.17083" target="_blank"><img src="https://img.shields.io/badge/arXiv-2408.17083-B31B1B?style=flat-square"></a> Fengyuan Dai, <u>Siteng Huang</u>, Min Zhang, Biao Gong, Donglin Wang, &quot;**Focus-Consistent Multi-Level Aggregation for Compositional Zero-Shot Learning**&quot;. *arXiv preprint arXiv:2408.17083*. [[pdf](https://arxiv.org/pdf/2408.17083.pdf)]
 
-### Thesis
+### Thesis & Report
+
+<img src="https://img.shields.io/badge/Report-Postdoctoral-815989?style=flat-square"> <u>Siteng Huang</u>, &quot;**Embodied Foundation Models for Robotics**&quot;. Zhejiang University, 2026.
 
 <img src="https://img.shields.io/badge/Thesis-Ph.D.-815989?style=flat-square"> <u>Siteng Huang</u>, &quot;**Model Transfer for Multimodal Understanding and Generation**&quot;. Zhejiang University, 2024.
 

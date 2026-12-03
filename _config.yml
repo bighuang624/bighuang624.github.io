@@ -7,7 +7,7 @@
 
 # Site Settings
 title                    : "Siteng Huang (黄思腾)"
-description              : "Focusing on Embodied AI, Multi-modal Large Models, and Efficient AI." # "Algorithm expert in DAMO Academy, Alibaba. Focusing on multi-modal large models."
+description              : ""
 repository               : "bighuang624/bighuang624.github.io"
 google_scholar_stats_use_cdn : true
 
@@ -23,7 +23,7 @@ baidu_site_verification  :  # get baidu_site_verification from https://ziyuan.ba
 author:
   name             : "Siteng Huang (黄思腾)"
   avatar           : "images/profile.png"
-  bio              : "Embodied AI Algorithm Expert @ Alibaba RynnBot Team"
+  bio              : "Targeting Physical AGI @ MolinX"
   location         : "Hangzhou, China"
   employer         :
   pubmed           : 

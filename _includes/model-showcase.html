@@ -1,0 +1,32 @@
+<link rel="stylesheet" href="{{ '/assets/css/model-showcase.css' | relative_url }}?v={{ site.time | date: '%s' }}">
+<section class="model-showcase" aria-label="Model demonstrations">
+  <!-- <p class="model-showcase-intro">Explore the models and their demonstrations below.</p> -->
+  <div class="model-showcase-nav" hidden>
+    <button type="button" data-direction="-1" aria-label="Previous models" aria-controls="model-showcase-track">&#8249;</button>
+    <button type="button" data-direction="1" aria-label="Next models" aria-controls="model-showcase-track">&#8250;</button>
+  </div>
+  <div class="model-showcase-track" id="model-showcase-track" tabindex="0" role="region" aria-label="Model gallery. Scroll horizontally to browse six models.">
+    {% for model in site.data.model_showcase %}
+    <article class="model-card" aria-labelledby="model-name-{{ forloop.index }}">
+      <div class="model-card-media" data-media="{{ model.media | escape }}" data-kind="{{ model.kind }}" data-title="{{ model.name | escape }} demonstration">
+        <a class="model-card-preview" href="{{ model.project }}" aria-label="View {{ model.name | escape }} project and demonstration">
+          <img src="{{ model.poster | relative_url }}" alt="{{ model.alt | escape }}" loading="lazy" decoding="async" width="640" height="360">
+          <span class="model-card-play" aria-hidden="true">&#9654; Watch demo</span>
+        </a>
+      </div>
+      <div class="model-card-body">
+        <h3 id="model-name-{{ forloop.index }}">{{ model.name }}{% if model.subtitle != '' %} <small>({{ model.subtitle }})</small>{% endif %}</h3>
+        <p class="model-card-focus">{{ model.focus }}</p>
+        <p class="model-card-description">{{ model.description }}</p>
+        <div class="model-card-links">
+          <a href="{{ model.project }}">{% if model.project == model.code %}Project &amp; Code{% else %}Project{% endif %}</a>
+          <a href="{{ model.paper }}">Paper</a>
+          {% if model.project != model.code %}<a href="{{ model.code }}">Code</a>{% endif %}
+        </div>
+      </div>
+    </article>
+    {% endfor %}
+  </div>
+  <!-- <p class="model-showcase-note">Official project demonstrations. Scroll or use the arrows to browse.</p> -->
+</section>
+<script src="{{ '/assets/js/model-showcase.js' | relative_url }}" defer></script>

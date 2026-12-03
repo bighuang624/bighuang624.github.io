@@ -47,21 +47,27 @@ redirect_from:
   color: #fff;
   border-color: #224b8d;
 }
-.pub-toggle-btn:hover {
+.pub-toggle-btn:hover:not(:disabled) {
   background: #224b8d;
   color: #fff;
   border-color: #224b8d;
+}
+.pub-toggle-btn:disabled {
+  background: #fff;
+  color: #999;
+  border-color: #ccc;
+  cursor: not-allowed;
 }
 .pub-panel.is-hidden {
   display: none;
 }
 </style>
 
-# 📝 Publications
+# 🔬 Research
 
-<div class="pub-toggle" role="group" aria-label="Publications view">
-  <button type="button" class="pub-toggle-btn is-active" data-target="pub-all" aria-pressed="true">Show by All</button>
-  <button type="button" class="pub-toggle-btn" data-target="pub-selected" aria-pressed="false">Show by Topic</button>
+<div class="pub-toggle" role="group" aria-label="Research view">
+  <button type="button" class="pub-toggle-btn is-active" data-target="pub-all" aria-pressed="true">All Publications</button>
+  <button type="button" class="pub-toggle-btn" data-target="pub-selected" aria-pressed="false" disabled>Research Focus</button>
 </div>
 
 <div id="pub-all" class="pub-panel" markdown="1">
@@ -98,8 +104,6 @@ redirect_from:
   });
 })();
 </script>
-
-{% include_relative includes/experience.md %}
 
 {% include_relative includes/services.md %}
 

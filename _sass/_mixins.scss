@@ -2,6 +2,17 @@
    MIXINS
    ========================================================================== */
 
+@mixin page-container {
+  @include container;
+  @include clearfix;
+  padding-left: 16px;
+  padding-right: 16px;
+
+  @include breakpoint($x-large) {
+    max-width: $x-large;
+  }
+}
+
 %tab-focus {
   /* Default*/
   outline: thin dotted $warning-color;

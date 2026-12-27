@@ -6,7 +6,7 @@
   position: sticky;
   top: 0;
   background-color: white;
-  border-bottom: 1px solid $border-color;
+  border-bottom: 1px solid #e2e7ec;
   -webkit-animation: intro 0.3s both;
           animation: intro 0.3s both;
   -webkit-animation-delay: 0.15s;
@@ -14,14 +14,8 @@
   z-index: 20;
 
   &__inner-wrap {
-    @include container;
-    @include clearfix;
-    padding: .5em;
-    font-family: $sans-serif-narrow;
-
-    @include breakpoint($x-large) {
-      max-width: $x-large;
-    }
+    @include page-container;
+    font-size: 14px;
 
     nav {
       z-index: 10;
@@ -44,7 +38,7 @@
 }
 
 .masthead__menu-home-item {
-  @include breakpoint($medium) {
+  @media (min-width: 811px) {
     display: block !important;
   }
   display: none !important;
@@ -56,7 +50,9 @@
   white-space: nowrap;
 
   &--lg {
-    padding-right: 2em;
+    margin-right: auto;
+
+    a { color: $text-color; }
     font-weight: 700;
   }
 }

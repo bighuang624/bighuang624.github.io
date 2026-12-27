@@ -9,7 +9,8 @@
   </div>
 
   <div class="author__content">
-    <h3 class="author__name">{{ author.name }}</h3>
+    {% assign names = author.name | split: ' (' %}
+    <h3 class="author__name">{{ names.first }}{% if names.size > 1 %} <span lang="zh">{{ names.last | remove: ')' }}</span>{% endif %}</h3>
     {% if author.bio %}<p class="author__bio">{{ author.bio }}</p>{% endif %}
   </div>
 
